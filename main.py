@@ -1,8 +1,13 @@
 import timeit
 
+# Завантаження функцій пошуку з файлів
+exec(open('bm-search-algo.py').read())
+exec(open('kmp-search-algo.py').read())
+exec(open('rk-search-algo.py').read())
+
 # Завантаження текстів (передбачається, що файли у папці files/)
 def load_text(file_path):
-    with open(file_path, 'r', encoding='utf-8') as f:
+    with open(file_path, 'r', encoding='latin-1') as f:
         return f.read()
 
 text1 = load_text('files/article-01.txt')

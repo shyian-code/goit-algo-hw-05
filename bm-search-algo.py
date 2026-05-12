@@ -4,7 +4,7 @@ def build_shift_table(pattern):
     length = len(pattern)
     for index, char in enumerate(pattern[:-1]):
         table[char] = length - index - 1
-    return table.get(char, length)
+    return table
 
 def boyer_moore_search(text, pattern):
     shift_table = build_shift_table(pattern)
